@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>B.Tech Registration</title>
+<link rel="stylesheet" href="style.css">
+<style>
+*{
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#ef90ad,#8ea3f8);
+  margin:0;
+  padding:30px;
+}
+
+.container{
+  max-width:800px;
+  margin:auto;
+}
+
+h1{
+  text-align:center;
+  color: purple;
+}
+
+.subtitle{
+  text-align:center;
+  color:black;
+  margin-bottom:30px;
+}
+
+.form-card{
+  background:#fff;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.1);
+}
+
+h2{
+  margin-top:30px;
+  margin-bottom:15px;
+  color:purple;
+  font-size:18px;
+}
+
+input, select, textarea{
+  width:100%;
+  padding:12px 14px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  font-size:14px;
+  margin-bottom:15px;
+  transition:0.3s;
+}
+
+input:focus, select:focus, textarea:focus{
+  border-color:#be82b7;
+  outline:none;
+  box-shadow:0 0 0 2px rgba(163,18,23,0.1);
+}
+
+textarea{
+  resize:none;
+  height:80px;
+}
+
+.row{
+  display:flex;
+  gap:15px;
+}
+
+.row > *{
+  flex:1;
+}
+
+.checkbox{
+  display:flex;
+  align-items:left;
+  gap:5px;
+  font-size:14px;
+  margin-top: 10px;
+}
+
+button{
+  width:90%;
+  margin-top:25px;
+  padding:15px;
+  background:linear-gradient(135deg,#ac72cc,#9b5a9a);
+  color:#fff;
+  border:none;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 20px rgba(163,18,23,0.3);
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .row{
+    flex-direction:column;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>B.Tech Admission Registration</h1>
+  <p class="subtitle">Fill in the details carefully</p>
+
+  <form class="form-card">
+
+    <h2>👤 Student Details</h2>
+    <input type="text" placeholder="Student Full Name *" required>
+    <div class="row">
+      <input type="date" required>
+      <select required>
+        <option value="">Gender *</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <h2>📞 Contact Details</h2>
+    <div class="row">
+      <input type="tel" placeholder="Mobile Number *" required>
+      <input type="email" placeholder="Email Address *" required>
+    </div>
+
+    <h2>🏠 Address</h2>
+    <div class="row">
+      <input type="text" placeholder="State *" required>
+      <input type="text" placeholder="City *" required>
+    </div>
+    <div class="row">
+      <input type="text" placeholder="District *" required>
+      <input type="text" placeholder="Pincode *" required>
+    </div>
+    <textarea placeholder="Full Address *" required></textarea>
+
+    <h2>🎓 Academic Qualification</h2>
+    <select required>
+      <option value="">Highest Qualification *</option>
+      <option>Intermediate / 12th</option>
+      <option>Diploma (Lateral Entry)</option>
+    </select>
+    <div class="row">
+      <input type="text" placeholder="Board / University *" required>
+      <input type="number" placeholder="Year of Passing *" required>
+    </div>
+    <input type="text" placeholder="Percentage / CGPA *" required>
+
+    <h2>📝 Entrance Exam</h2>
+    <select>
+      <option value="">Entrance Exam</option>
+      <option>EAMCET</option>
+      <option>JEE</option>
+      <option>Other</option>
+      <option>Not Written</option>
+    </select>
+    <div class="row">
+      <input type="text" placeholder="Hall Ticket Number">
+      <input type="text" placeholder="Rank / Score">
+    </div>
+
+    <h2>🏫 Programme & Campus</h2>
+    <div class="row">
+      <select required>
+        <option value="">Select Branch *</option>
+        <option>CSE</option>
+        <option>CSE (AI & ML)</option>
+        <option>CSE (Data Science)</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>ME</option>
+        <option>Civil</option>
+      </select>
+      <select required>
+        <option value="">Preferred Campus *</option>
+        <option>Main Campus</option>
+        <option>City Campus</option>
+        <option>Engineering Campus</option>
+      </select>
+    </div>
+
+    <h2>🏠 Facilities</h2>
+    <div class="row">
+      <select required>
+        <option value="">Hostel Required? *</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+      <select>
+        <option value="">Transport Required?</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+    </div>
+
+    <h2>👨‍👩‍👧 Parent Details</h2>
+    <div class="row">
+      <input type="text" placeholder="Parent / Guardian Name *" required>
+      <input type="tel" placeholder="Parent Mobile Number *" required>
+    </div>
+
+    <div class="checkbox">
+      <input type="checkbox" required>
+      <label>I confirm that the above information is correct</label>
+    </div>
+
+    <button type="submit">Submit Application</button>
+
+  </form>
+</div>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome | KLH University</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Cambria, serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background: linear-gradient(135deg, #5b31d0, #8e55ae);
+      color:white;
+      text-align:center;
+    }
+
+    .welcome-box{
+      background: rgba(255,255,255,0.15);
+      padding:50px 40px;
+      border-radius:20px;
+      box-shadow:0 20px 50px rgba(0,0,0,0.35);
+      max-width:600px;
+    }
+
+    .welcome-box h1{
+      font-size:42px;
+      margin-bottom:15px;
+    }
+
+    .welcome-box h1 span{
+      color:#ffd700;
+    }
+
+    .welcome-box p{
+      font-size:18px;
+      margin-bottom:30px;
+      line-height:1.6;
+      color:#f1f5f4;
+    }
+
+    .welcome-btn{
+      padding:14px 34px;
+      font-size:18px;
+      font-weight:600;
+      border:none;
+      border-radius:30px;
+      background: linear-gradient(135deg, #ffd700, #ffb703);
+      color:#000;
+      cursor:pointer;
+      transition:0.3s;
+      box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .welcome-btn:hover{
+      transform: translateY(-3px);
+      box-shadow:0 12px 30px rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="welcome-box">
+    <h1>Welcome to <span>KLH University</span></h1>
+    <p>
+      Department Achievements, Placements & Information Hub<br>
+      Bachupally Campus
+    </p>
+
+    <!-- Button opens your main project -->
+    <button class="welcome-btn" onclick="location.href='bonnu.html'">
+      Know More →
+    </button>
+  </div>
+
+</body>
+</html>
